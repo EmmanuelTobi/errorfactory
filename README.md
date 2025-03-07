@@ -14,12 +14,6 @@ This package provides a comprehensive error handling system for Node.js backend 
 - **Express Middleware**: Ready-to-use Express error handling middleware
 - **Async Handler**: Utility to simplify async error handling in Express routes
 
-## Installation
-
-```bash
-npm install advanced-error-handler
-```
-
 ## Basic Usage
 
 ```typescript
